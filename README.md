@@ -39,9 +39,9 @@ Gram is a lightweight, background Windows application that brings local AI-power
 
 ## Quick Start
 
-### Running from Pre-built Folder (`dist\Gram\`)
-1. Download or extract the `Gram/` release folder.
-2. Double-click `Gram.exe`.
+### Running from Pre-built Executable (`dist\Gram\Gram.exe`)
+1. Download or navigate to `dist\Gram\`.
+2. Double-click `Gram.exe` (a self-contained standalone binary with zero external dependencies).
 3. If running for the first time, the **Welcome Setup Wizard** will appear to verify your local Ollama connection and hotkeys.
 4. Once completed, a stylish blue **G** icon will appear in your system tray.
 

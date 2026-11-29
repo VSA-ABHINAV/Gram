@@ -19,9 +19,7 @@ env/
 .env
 
 # PyInstaller build output
-dist/
 build/
-*.spec
 
 # App data and logs
 *.db
