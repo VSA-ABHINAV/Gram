@@ -1,0 +1,600 @@
+{"input": "I am working in this company since 2019.", "output": "I have been working in this company since 2019."}
+{"input": "She is staying with her parents since last month.", "output": "She has been staying with her parents since last month."}
+{"input": "We are waiting for the bus since morning.", "output": "We have been waiting for the bus since morning."}
+{"input": "He is teaching in that school for ten years.", "output": "He has been teaching in that school for ten years."}
+{"input": "They are living in Pune since 2015.", "output": "They have been living in Pune since 2015."}
+{"input": "I am knowing the answer.", "output": "I know the answer."}
+{"input": "She is having two brothers.", "output": "She has two brothers."}
+{"input": "We are understanding the problem now.", "output": "We understand the problem now."}
+{"input": "He is wanting to meet you.", "output": "He wants to meet you."}
+{"input": "I am not believing this news.", "output": "I do not believe this news."}
+{"input": "Yesterday I go to the market with my mother.", "output": "Yesterday I went to the market with my mother."}
+{"input": "Last week we shift to a new flat.", "output": "Last week we shifted to a new flat."}
+{"input": "She complete her graduation in 2020.", "output": "She completed her graduation in 2020."}
+{"input": "He call me yesterday evening.", "output": "He called me yesterday evening."}
+{"input": "They visit Goa last December.", "output": "They visited Goa last December."}
+{"input": "I did not went to the meeting.", "output": "I did not go to the meeting."}
+{"input": "She did not came for the interview.", "output": "She did not come for the interview."}
+{"input": "We did not received the parcel yet.", "output": "We did not receive the parcel yet."}
+{"input": "He has went to Bangalore.", "output": "He has gone to Bangalore."}
+{"input": "I have saw this movie already.", "output": "I have seen this movie already."}
+{"input": "She has wrote a long email.", "output": "She has written a long email."}
+{"input": "They have ate lunch already.", "output": "They have eaten lunch already."}
+{"input": "The train has leave the station.", "output": "The train has left the station."}
+{"input": "I have finish my work.", "output": "I have finished my work."}
+{"input": "He will came to the office tomorrow.", "output": "He will come to the office tomorrow."}
+{"input": "We will discussed it in the meeting.", "output": "We will discuss it in the meeting."}
+{"input": "She will joined next week.", "output": "She will join next week."}
+{"input": "By the time we reached, the shop closed.", "output": "By the time we reached, the shop had closed."}
+{"input": "When I called him, he already left.", "output": "When I called him, he had already left."}
+{"input": "I am living in Chennai since my childhood.", "output": "I have been living in Chennai since my childhood."}
+{"input": "My father is working in the bank for twenty years.", "output": "My father has been working in the bank for twenty years."}
+{"input": "The baby is sleeping since noon.", "output": "The baby has been sleeping since noon."}
+{"input": "I am going to the temple every morning.", "output": "I go to the temple every morning."}
+{"input": "We are playing cricket every Sunday.", "output": "We play cricket every Sunday."}
+{"input": "They are going for a walk every evening.", "output": "They go for a walk every evening."}
+{"input": "The shop is opening at nine every day.", "output": "The shop opens at nine every day."}
+{"input": "I am believing that he is honest.", "output": "I believe that he is honest."}
+{"input": "She is preferring tea over coffee.", "output": "She prefers tea over coffee."}
+{"input": "We are not having enough time.", "output": "We do not have enough time."}
+{"input": "He is owning a small shop.", "output": "He owns a small shop."}
+{"input": "The children are playing since morning.", "output": "The children have been playing since morning."}
+{"input": "I am feeling tired yesterday.", "output": "I felt tired yesterday."}
+{"input": "She is looking very happy last night.", "output": "She looked very happy last night."}
+{"input": "When did you came back?", "output": "When did you come back?"}
+{"input": "Why did she left early?", "output": "Why did she leave early?"}
+{"input": "He didn't liked the food.", "output": "He didn't like the food."}
+{"input": "They didn't informed us about the meeting.", "output": "They didn't inform us about the meeting."}
+{"input": "I have been knowing him for years.", "output": "I have known him for years."}
+{"input": "She has been having a headache since morning.", "output": "She has had a headache since morning."}
+{"input": "By next month, I will completed the project.", "output": "By next month, I will have completed the project."}
+{"input": "He don't know the answer.", "output": "He doesn't know the answer."}
+{"input": "She don't like coffee in the morning.", "output": "She doesn't like coffee in the morning."}
+{"input": "It don't matter now, so let us proceed.", "output": "It doesn't matter now, so let us proceed."}
+{"input": "My brother don't stay with us.", "output": "My brother doesn't stay with us."}
+{"input": "The manager don't approve this.", "output": "The manager doesn't approve this."}
+{"input": "They was waiting outside the gate.", "output": "They were waiting outside the gate."}
+{"input": "We was late for the class.", "output": "We were late for the class."}
+{"input": "You was right about him.", "output": "You were right about him."}
+{"input": "The students was excited about the trip.", "output": "The students were excited about the trip."}
+{"input": "He have two cars and a bike.", "output": "He has two cars and a bike."}
+{"input": "She have completed the report.", "output": "She has completed the report."}
+{"input": "My father have a shop.", "output": "My father has a shop."}
+{"input": "Each of the boys have a bag.", "output": "Each of the boys has a bag."}
+{"input": "Everyone are ready for the meeting.", "output": "Everyone is ready for the meeting."}
+{"input": "Somebody have taken my pen.", "output": "Somebody has taken my pen."}
+{"input": "Nobody know the truth about the incident.", "output": "Nobody knows the truth about the incident."}
+{"input": "One of my friends are coming.", "output": "One of my friends is coming."}
+{"input": "The list of items are on the desk.", "output": "The list of items is on the desk."}
+{"input": "The news are shocking for everyone.", "output": "The news is shocking for everyone."}
+{"input": "Mathematics are my favourite subject.", "output": "Mathematics is my favourite subject."}
+{"input": "My trousers is torn at the knee.", "output": "My trousers are torn at the knee."}
+{"input": "The scissors is blunt and cannot cut.", "output": "The scissors are blunt and cannot cut."}
+{"input": "There is many problems in this plan.", "output": "There are many problems in this plan."}
+{"input": "There was three people in the room.", "output": "There were three people in the room."}
+{"input": "There are a book on the table.", "output": "There is a book on the table."}
+{"input": "He go to school every day.", "output": "He goes to school every day."}
+{"input": "She work in a hospital.", "output": "She works in a hospital."}
+{"input": "The bus leave at seven.", "output": "The bus leaves at seven."}
+{"input": "My sister study in college.", "output": "My sister studies in college."}
+{"input": "It take two hours to reach there.", "output": "It takes two hours to reach there."}
+{"input": "The boys plays in the ground.", "output": "The boys play in the ground."}
+{"input": "My parents wants me to study.", "output": "My parents want me to study."}
+{"input": "The teachers is on strike.", "output": "The teachers are on strike."}
+{"input": "The dog bark at night.", "output": "The dog barks at night."}
+{"input": "These machines needs repair before Monday.", "output": "These machines need repair before Monday."}
+{"input": "The water are dirty in this tank.", "output": "The water is dirty in this tank."}
+{"input": "Neither of the answers are correct.", "output": "Neither of the answers is correct."}
+{"input": "The police is investigating the case.", "output": "The police are investigating the case."}
+{"input": "Ten kilometres are a long distance.", "output": "Ten kilometres is a long distance."}
+{"input": "Bread and butter are my breakfast.", "output": "Bread and butter is my breakfast."}
+{"input": "I am going to office now.", "output": "I am going to the office now."}
+{"input": "She went to market to buy vegetables.", "output": "She went to the market to buy vegetables."}
+{"input": "We reached station on time.", "output": "We reached the station on time."}
+{"input": "I left home in morning.", "output": "I left home in the morning."}
+{"input": "He plays guitar very well.", "output": "He plays the guitar very well."}
+{"input": "She is best singer in our class.", "output": "She is the best singer in our class."}
+{"input": "It was most difficult exam.", "output": "It was the most difficult exam."}
+{"input": "He is honest man and everyone respects him.", "output": "He is an honest man and everyone respects him."}
+{"input": "She is engineer in a private firm.", "output": "She is an engineer in a private firm."}
+{"input": "I waited for hour at the station.", "output": "I waited for an hour at the station."}
+{"input": "He is European citizen living in India.", "output": "He is a European citizen living in India."}
+{"input": "My uncle is MLA from our district.", "output": "My uncle is an MLA from our district."}
+{"input": "I bought umbrella yesterday from the market.", "output": "I bought an umbrella yesterday from the market."}
+{"input": "She wants to be doctor.", "output": "She wants to be a doctor."}
+{"input": "We need new car for the family.", "output": "We need a new car for the family."}
+{"input": "There is apple in the fridge.", "output": "There is an apple in the fridge."}
+{"input": "I have dog and a cat.", "output": "I have a dog and a cat."}
+{"input": "The sun rises in east.", "output": "The sun rises in the east."}
+{"input": "He lives in United States.", "output": "He lives in the United States."}
+{"input": "We crossed Ganga by boat.", "output": "We crossed the Ganga by boat."}
+{"input": "Mount Everest is highest peak.", "output": "Mount Everest is the highest peak."}
+{"input": "I read newspaper daily in the morning.", "output": "I read the newspaper daily in the morning."}
+{"input": "She plays violin in the orchestra.", "output": "She plays the violin in the orchestra."}
+{"input": "Please close door when you leave.", "output": "Please close the door when you leave."}
+{"input": "I go to temple every Friday.", "output": "I go to the temple every Friday."}
+{"input": "Doctor advised me to rest.", "output": "The doctor advised me to rest."}
+{"input": "Teacher was angry with us.", "output": "The teacher was angry with us."}
+{"input": "I met old friend at the mall.", "output": "I met an old friend at the mall."}
+{"input": "It is honour to meet you.", "output": "It is an honour to meet you."}
+{"input": "He has MBA degree from a good college.", "output": "He has an MBA degree from a good college."}
+{"input": "We waited for bus for thirty minutes.", "output": "We waited for the bus for thirty minutes."}
+{"input": "She is only child in the family.", "output": "She is the only child in the family."}
+{"input": "I need to buy laptop for my sister.", "output": "I need to buy a laptop for my sister."}
+{"input": "He is in hurry to catch the train.", "output": "He is in a hurry to catch the train."}
+{"input": "They went for walk after dinner.", "output": "They went for a walk after dinner."}
+{"input": "We had great time at the party.", "output": "We had a great time at the party."}
+{"input": "It was unforgettable experience for all of us.", "output": "It was an unforgettable experience for all of us."}
+{"input": "She made mistake in the form.", "output": "She made a mistake in the form."}
+{"input": "I have an appointment with dentist.", "output": "I have an appointment with the dentist."}
+{"input": "He is looking for job in Bangalore.", "output": "He is looking for a job in Bangalore."}
+{"input": "I bought two book yesterday.", "output": "I bought two books yesterday."}
+{"input": "She has three sister in her family.", "output": "She has three sisters in her family."}
+{"input": "There are many tree in the garden.", "output": "There are many trees in the garden."}
+{"input": "I need some pen to write.", "output": "I need some pens to write."}
+{"input": "He gave me two advice.", "output": "He gave me two pieces of advice."}
+{"input": "She gave me many information.", "output": "She gave me a lot of information."}
+{"input": "We have five child in the class.", "output": "We have five children in the class."}
+{"input": "Two man were standing outside.", "output": "Two men were standing outside."}
+{"input": "The baby has two tooth now.", "output": "The baby has two teeth now."}
+{"input": "I have pain in both my foot.", "output": "I have pain in both my feet."}
+{"input": "He lost two knife in the move.", "output": "He lost two knives in the move."}
+{"input": "The city has many bridge.", "output": "The city has many bridges."}
+{"input": "We bought two box of sweets.", "output": "We bought two boxes of sweets."}
+{"input": "She has many dress in her wardrobe.", "output": "She has many dresses in her wardrobe."}
+{"input": "There are three bus in the depot.", "output": "There are three buses in the depot."}
+{"input": "The teacher called two student.", "output": "The teacher called two students."}
+{"input": "I have many friend in Delhi.", "output": "I have many friends in Delhi."}
+{"input": "He owns two house in the city.", "output": "He owns two houses in the city."}
+{"input": "The hotel has fifty room.", "output": "The hotel has fifty rooms."}
+{"input": "We need more chair for the meeting.", "output": "We need more chairs for the meeting."}
+{"input": "There are five member in the team.", "output": "There are five members in the team."}
+{"input": "She bought two kilo of rice.", "output": "She bought two kilos of rice."}
+{"input": "I read three book last month.", "output": "I read three books last month."}
+{"input": "The shop sells many item.", "output": "The shop sells many items."}
+{"input": "He has two pet dog.", "output": "He has two pet dogs."}
+{"input": "We visited three temple in one day.", "output": "We visited three temples in one day."}
+{"input": "There are two photo on the wall.", "output": "There are two photos on the wall."}
+{"input": "She has many jewel in her box.", "output": "She has many jewels in her box."}
+{"input": "The office has three printer.", "output": "The office has three printers."}
+{"input": "I have two cousin in Mumbai.", "output": "I have two cousins in Mumbai."}
+{"input": "The garden has many flower.", "output": "The garden has many flowers."}
+{"input": "He wrote two letter to the bank.", "output": "He wrote two letters to the bank."}
+{"input": "We saw many bird near the lake.", "output": "We saw many birds near the lake."}
+{"input": "She keeps three cat at home.", "output": "She keeps three cats at home."}
+{"input": "There are many shop in this street.", "output": "There are many shops in this street."}
+{"input": "I am going to home now.", "output": "I am going home now."}
+{"input": "She is married with a doctor.", "output": "She is married to a doctor."}
+{"input": "He is good in mathematics.", "output": "He is good at mathematics."}
+{"input": "I am interested to learn French.", "output": "I am interested in learning French."}
+{"input": "She is afraid from dogs.", "output": "She is afraid of dogs."}
+{"input": "We reached to the airport early.", "output": "We reached the airport early."}
+{"input": "He congratulated me for my success.", "output": "He congratulated me on my success."}
+{"input": "She insisted to come along.", "output": "She insisted on coming along."}
+{"input": "He is capable to handle the team.", "output": "He is capable of handling the team."}
+{"input": "They are dependent of their parents.", "output": "They are dependent on their parents."}
+{"input": "I prefer coffee than tea.", "output": "I prefer coffee to tea."}
+{"input": "She is angry on me.", "output": "She is angry with me."}
+{"input": "We arrived to Chennai at noon.", "output": "We arrived in Chennai at noon."}
+{"input": "I will meet you in Monday.", "output": "I will meet you on Monday."}
+{"input": "The meeting is in 5 pm.", "output": "The meeting is at 5 pm."}
+{"input": "She was standing in the bus stop.", "output": "She was standing at the bus stop."}
+{"input": "He lives in the second floor.", "output": "He lives on the second floor."}
+{"input": "I have worked here since three years.", "output": "I have worked here for three years."}
+{"input": "She has been ill since two weeks.", "output": "She has been ill for two weeks."}
+{"input": "He came on 10 o'clock.", "output": "He came at 10 o'clock."}
+{"input": "I am not familiar to this software.", "output": "I am not familiar with this software."}
+{"input": "He apologized about his mistake.", "output": "He apologized for his mistake."}
+{"input": "We should comply to the rules.", "output": "We should comply with the rules."}
+{"input": "She is worried about of the results.", "output": "She is worried about the results."}
+{"input": "He died with malaria last year.", "output": "He died of malaria last year."}
+{"input": "The train is bound to Delhi.", "output": "The train is bound for Delhi."}
+{"input": "She is engaged with a businessman.", "output": "She is engaged to a businessman."}
+{"input": "I am used to wake up early.", "output": "I am used to waking up early."}
+{"input": "He prevented me to go there.", "output": "He prevented me from going there."}
+{"input": "We are looking forward to meet you.", "output": "We are looking forward to meeting you."}
+{"input": "She has no control on her temper.", "output": "She has no control over her temper."}
+{"input": "The teacher was angry on the students.", "output": "The teacher was angry with the students."}
+{"input": "I am confident on my answer.", "output": "I am confident about my answer."}
+{"input": "He is addicted with his phone.", "output": "He is addicted to his phone."}
+{"input": "We stayed in a hotel nearby the station.", "output": "We stayed in a hotel near the station."}
+{"input": "Yesterday I go to the office and meet my new manager.", "output": "Yesterday I went to the office and met my new manager."}
+{"input": "She don't have no time for the meeting.", "output": "She doesn't have any time for the meeting."}
+{"input": "He is working here since five years and he know everyone.", "output": "He has been working here for five years and he knows everyone."}
+{"input": "The informations which you shared was very useful.", "output": "The information that you shared was very useful."}
+{"input": "I am having two brother and one sister.", "output": "I have two brothers and one sister."}
+{"input": "We was waiting for the bus since morning.", "output": "We had been waiting for the bus since morning."}
+{"input": "She didn't went to the market because she was having fever.", "output": "She didn't go to the market because she had a fever."}
+{"input": "The manager want to discuss the new policy with we.", "output": "The manager wants to discuss the new policy with us."}
+{"input": "There is many problem in this report.", "output": "There are many problems in this report."}
+{"input": "Each of the student have submitted the assignment.", "output": "Each of the students has submitted the assignment."}
+{"input": "I have went to Delhi last week and meet my uncle.", "output": "I went to Delhi last week and met my uncle."}
+{"input": "She is knowing the answer but she don't want to tell.", "output": "She knows the answer but she doesn't want to tell."}
+{"input": "He is best student in the class and he work very hard.", "output": "He is the best student in the class and he works very hard."}
+{"input": "We reached to the station late and miss the train.", "output": "We reached the station late and missed the train."}
+{"input": "The childrens was playing in the garden when it start raining.", "output": "The children were playing in the garden when it started raining."}
+{"input": "I am living in this city since ten years and I never seen such traffic.", "output": "I have been living in this city for ten years and I have never seen such traffic."}
+{"input": "My father have a small shop which sell vegetables.", "output": "My father has a small shop which sells vegetables."}
+{"input": "She told me that she will came tomorrow.", "output": "She told me that she would come tomorrow."}
+{"input": "The meeting was schedule for 10 am but it start late.", "output": "The meeting was scheduled for 10 am but it started late."}
+{"input": "He don't like coffee but he drink tea daily.", "output": "He doesn't like coffee but he drinks tea daily."}
+{"input": "There was three people in the room and nobody was knowing the answer.", "output": "There were three people in the room and nobody knew the answer."}
+{"input": "I have bought a new laptop yesterday and it work very fast.", "output": "I bought a new laptop yesterday and it works very fast."}
+{"input": "She is having a headache since morning so she take rest at home.", "output": "She has had a headache since morning, so she is taking rest at home."}
+{"input": "The company have launch a new product last month.", "output": "The company launched a new product last month."}
+{"input": "We should respect to our elders and help the poors.", "output": "We should respect our elders and help the poor."}
+{"input": "He is one of the best player in the team and he play very well.", "output": "He is one of the best players in the team and he plays very well."}
+{"input": "I am not agree with your opinion on this matter and I want to discussed it with you.", "output": "I do not agree with your opinion on this matter and I want to discuss it with you."}
+{"input": "She is looking forward to meet you at the party and she is very much excited.", "output": "She is looking forward to meeting you at the party and she is very excited."}
+{"input": "The furnitures in the new office is very expensive and we need to replaced them.", "output": "The furniture in the new office is very expensive and we need to replace it."}
+{"input": "He didn't replied to my mail and I am waiting since two days.", "output": "He didn't reply to my mail and I have been waiting for two days."}
+{"input": "My brother is working in bank since 2018.", "output": "My brother has been working in a bank since 2018."}
+{"input": "The teacher give us many homeworks yesterday.", "output": "The teacher gave us a lot of homework yesterday."}
+{"input": "I am going to home because I am not feeling well since morning.", "output": "I am going home because I have not been feeling well since morning."}
+{"input": "She prefer tea than coffee in the morning.", "output": "She prefers tea to coffee in the morning."}
+{"input": "We was very tired after the journey and go to sleep early.", "output": "We were very tired after the journey and went to sleep early."}
+{"input": "The news are very disturbing and I am not able to slept.", "output": "The news is very disturbing and I am not able to sleep."}
+{"input": "He has completed his graduation in 2019 and now he work in a factory.", "output": "He completed his graduation in 2019 and now he works in a factory."}
+{"input": "There is no any vacancy in our company and the management have decided to freeze hiring.", "output": "There is no vacancy in our company and the management has decided to freeze hiring."}
+{"input": "I am having a car but I don't know driving.", "output": "I have a car but I don't know how to drive."}
+{"input": "She don't have enough money to bought a new dress.", "output": "She doesn't have enough money to buy a new dress."}
+{"input": "The students was asked to submitted their reports.", "output": "The students were asked to submit their reports."}
+{"input": "He is more taller than his brother and he play basketball.", "output": "He is taller than his brother and he plays basketball."}
+{"input": "This is the most cheapest phone in the market and it have a good battery.", "output": "This is the cheapest phone in the market and it has a good battery."}
+{"input": "I have been knowing her since childhood and she always helps to others.", "output": "I have known her since childhood and she always helps others."}
+{"input": "He suggested me to take a leave.", "output": "He suggested that I take a leave."}
+{"input": "She explained me the whole process.", "output": "She explained the whole process to me."}
+{"input": "I am used to work late at night so I don't mind to stay back.", "output": "I am used to working late at night so I don't mind staying back."}
+{"input": "The train was late and we was waiting since morning.", "output": "The train was late and we had been waiting since morning."}
+{"input": "He is suffering with fever since yesterday.", "output": "He has been suffering from fever since yesterday."}
+{"input": "They has decided to shifted to a new office.", "output": "They have decided to shift to a new office."}
+{"input": "I am writing this mail to informed you about the delay.", "output": "I am writing this email to inform you about the delay."}
+{"input": "The report was send to all the employee yesterday.", "output": "The report was sent to all the employees yesterday."}
+{"input": "We are have a meeting tomorrow to discussed the budget.", "output": "We are having a meeting tomorrow to discuss the budget."}
+{"input": "She has been working in this company since 2015 and she have a lot of experiences.", "output": "She has been working in this company since 2015 and she has a lot of experience."}
+{"input": "The clients was not happy with the service which we provide.", "output": "The clients were not happy with the service that we provided."}
+{"input": "I am not understanding why he is behave like this.", "output": "I do not understand why he is behaving like this."}
+{"input": "There are many employees who doesn't follow the rules.", "output": "There are many employees who do not follow the rules."}
+{"input": "He don't have any idea about the new project and he don't attend the meetings.", "output": "He does not have any idea about the new project and he does not attend the meetings."}
+{"input": "The manager asked me to not to came late again.", "output": "The manager asked me not to come late again."}
+{"input": "We need to discussed the budget in tomorrow meeting.", "output": "We need to discuss the budget in tomorrow's meeting."}
+{"input": "I have send the files to you yesterday but you did not replied.", "output": "I sent the files to you yesterday but you did not reply."}
+{"input": "Please confirm that you have received the payment or not.", "output": "Please confirm whether you have received the payment."}
+{"input": "He is working in this project since last month.", "output": "He has been working on this project since last month."}
+{"input": "The team members was informed about the change in schedule.", "output": "The team members were informed about the change in the schedule."}
+{"input": "I am having a doubt regarding to the new policy.", "output": "I have a doubt regarding the new policy."}
+{"input": "She didn't attended the training because she was in leave.", "output": "She didn't attend the training because she was on leave."}
+{"input": "The company is looking for a candidates with good communication skill.", "output": "The company is looking for candidates with good communication skills."}
+{"input": "He has applied for a job in reputed company last week.", "output": "He applied for a job in a reputed company last week."}
+{"input": "I am very much interested to join your organisation.", "output": "I am very interested in joining your organisation."}
+{"input": "The staffs are not aware about the new rules.", "output": "The staff are not aware of the new rules."}
+{"input": "We are planning to expanded our business in next year.", "output": "We are planning to expand our business next year."}
+{"input": "He is having twenty years of experience in marketing and he know the market well.", "output": "He has twenty years of experience in marketing and he knows the market well."}
+{"input": "My colleague is knowing the client very well since long time.", "output": "My colleague has known the client for a long time."}
+{"input": "We did not received the invoice till now.", "output": "We have not received the invoice yet."}
+{"input": "The employees was asked to submit there documents.", "output": "The employees were asked to submit their documents."}
+{"input": "She is elder than me by two years but she look younger.", "output": "She is older than me by two years but she looks younger."}
+{"input": "He is my elder brother and he live in Delhi since 2015.", "output": "He is my elder brother and he has been living in Delhi since 2015."}
+{"input": "I am staying in Bangalore since 2016 with my uncle family.", "output": "I have been staying in Bangalore since 2016 with my uncle's family."}
+{"input": "The prices of vegetables has increased a lot in last few weeks.", "output": "The prices of vegetables have increased a lot in the last few weeks."}
+{"input": "One of my friend is working in a MNC.", "output": "One of my friends is working in an MNC."}
+{"input": "She was very happy because she get selected for a interview.", "output": "She was very happy because she got selected for an interview."}
+{"input": "The project was complete by the team within deadline.", "output": "The project was completed by the team within the deadline."}
+{"input": "I have informed to the manager about the issue yesterday.", "output": "I informed the manager about the issue yesterday."}
+{"input": "He is not having any problem with the new system since last week.", "output": "He has not had any problem with the new system since last week."}
+{"input": "The customers is complaining about the delay in delivery since two days.", "output": "The customers have been complaining about the delay in delivery for two days."}
+{"input": "We was not aware about the meeting.", "output": "We were not aware of the meeting."}
+{"input": "I am forward this mail to you for your references.", "output": "I am forwarding this mail to you for your reference."}
+{"input": "The data was collect from 100 household in the village.", "output": "The data were collected from 100 households in the village."}
+{"input": "He has been promoted as the manager last month.", "output": "He was promoted to manager last month."}
+{"input": "She is working as a teacher in a school since 2017 and she love her job.", "output": "She has been working as a teacher in a school since 2017 and she loves her job."}
+{"input": "The meeting will be held on tomorrow at 11 am and all the members are requested to attended it.", "output": "The meeting will be held tomorrow at 11 am and all the members are requested to attend it."}
+{"input": "I am sorry for the inconvenience which caused to you and I assure that it will not happened again.", "output": "I am sorry for the inconvenience caused to you and I assure you that it will not happen again."}
+{"input": "The candidates was asked to bring there original documents.", "output": "The candidates were asked to bring their original documents."}
+{"input": "He don't know how to operating the machine.", "output": "He doesn't know how to operate the machine."}
+{"input": "I have completed my graduation in 2018 and after that I am working here.", "output": "I completed my graduation in 2018 and after that I have been working here."}
+{"input": "The manager didn't approved my leave request because of shortage of staff.", "output": "The manager didn't approve my leave request because of a shortage of staff."}
+{"input": "We are having four member in our team.", "output": "We have four members in our team."}
+{"input": "She has many knowledge about the subject and she can guided the students.", "output": "She has a lot of knowledge about the subject and she can guide the students."}
+{"input": "I am look forward to hear from you.", "output": "I am looking forward to hearing from you."}
+{"input": "The furnitures was delivered yesterday but one chairs is missing.", "output": "The furniture was delivered yesterday but one chair is missing."}
+{"input": "I am staying with my uncle family in Mumbai since two years.", "output": "I have been staying with my uncle's family in Mumbai for two years."}
+{"input": "I have visited to the Taj Mahal last year.", "output": "I visited the Taj Mahal last year."}
+{"input": "The train was too much crowded and we was standing for two hours.", "output": "The train was very crowded and we were standing for two hours."}
+{"input": "She told that she will come tomorrow.", "output": "She said that she would come tomorrow."}
+{"input": "The office are closed on every Sunday.", "output": "The office is closed every Sunday."}
+{"input": "I am not able to understood the question because it was too much difficult.", "output": "I am not able to understand the question because it was too difficult."}
+{"input": "He was die in a accident last year.", "output": "He died in an accident last year."}
+{"input": "The children was very excited about the trip which plan by school.", "output": "The children were very excited about the trip which was planned by the school."}
+{"input": "We have to discussed the matter with the client and informed him about the delay.", "output": "We have to discuss the matter with the client and inform him about the delay."}
+{"input": "I have been working here from 2019 and I never faced any problem.", "output": "I have been working here since 2019 and I have never faced any problem."}
+{"input": "The list of participants are attached with this mail.", "output": "The list of participants is attached to this mail."}
+{"input": "He is having a good knowledge of computers.", "output": "He has a good knowledge of computers."}
+{"input": "The road was blocked because an accident which happened in the morning.", "output": "The road was blocked because of an accident that happened in the morning."}
+{"input": "She was not present on the meeting yesterday because she was suffering with fever.", "output": "She was not present at the meeting yesterday because she was suffering from fever."}
+{"input": "I am having many works to do today.", "output": "I have a lot of work to do today."}
+{"input": "The price of gold have increased sharp in last few months.", "output": "The price of gold has increased sharply in the last few months."}
+{"input": "He is working here as a trainee since six months.", "output": "He has been working here as a trainee for six months."}
+{"input": "We are not knowing the exact reason of the failure.", "output": "We do not know the exact reason for the failure."}
+{"input": "The employees are demanding for a salary hike since last year.", "output": "The employees have been demanding a salary hike since last year."}
+{"input": "She is my sister and she is elder than me by three year.", "output": "She is my sister and she is older than me by three years."}
+{"input": "The book which I bought it yesterday is very much interesting.", "output": "The book that I bought yesterday is very interesting."}
+{"input": "He don't have no money to pay the fee.", "output": "He doesn't have any money to pay the fee."}
+{"input": "The students was not allowed to entered the lab.", "output": "The students were not allowed to enter the lab."}
+{"input": "I have wrote a letter to principal yesterday.", "output": "I wrote a letter to the principal yesterday."}
+{"input": "The manager is having a meeting with the clients since 10 am.", "output": "The manager has been in a meeting with the clients since 10 am."}
+{"input": "We should not waste our time and energy for useless things and focus in our work.", "output": "We should not waste our time and energy on useless things and focus on our work."}
+{"input": "The results was announced yesterday and the students was happy.", "output": "The results were announced yesterday and the students were happy."}
+{"input": "I am thinking to apply for a new job.", "output": "I am thinking of applying for a new job."}
+{"input": "He is one of my best friend and he always helps to me.", "output": "He is one of my best friends and he always helps me."}
+{"input": "There is not enough waters for all the plant in the garden.", "output": "There is not enough water for all the plants in the garden."}
+{"input": "She has a very good command in English and she can speak very fluent.", "output": "She has a very good command of English and she can speak fluently."}
+{"input": "We are waiting for the approval from last week.", "output": "We have been waiting for the approval since last week."}
+{"input": "The project is delayed because the team was not having enough resources.", "output": "The project is delayed because the team did not have enough resources."}
+{"input": "He is very much interested in to learn new technologies.", "output": "He is very interested in learning new technologies."}
+{"input": "The shops was closed when we reach there.", "output": "The shops were closed when we reached there."}
+{"input": "I have been living in this house from my childhood and I am knowing everyone here.", "output": "I have been living in this house since my childhood and I know everyone here."}
+{"input": "The teacher told us to not make noise in the class and to complete our works.", "output": "The teacher told us not to make noise in the class and to complete our work."}
+{"input": "He is having three childrens.", "output": "He has three children."}
+{"input": "The salary was credited in my account yesterday but the amount is less than the expected.", "output": "The salary was credited to my account yesterday but the amount is less than expected."}
+{"input": "She is not able to attending the function due to she is unwell.", "output": "She is not able to attend the function because she is unwell."}
+{"input": "The company have decided to increased the salary of all employees from next month.", "output": "The company has decided to increase the salary of all employees from next month."}
+{"input": "I am not feeling well since yesterday morning so I will not able to come to office.", "output": "I have not been feeling well since yesterday morning, so I will not be able to come to the office."}
+{"input": "The candidates has to submitted the form before 5 pm.", "output": "The candidates have to submit the form before 5 pm."}
+{"input": "My mother is cooking food when I reached to home.", "output": "My mother was cooking food when I reached home."}
+{"input": "He has been selected for the post of the manager and he will joined next month.", "output": "He has been selected for the post of manager and he will join next month."}
+{"input": "The guests was served with dinner at 9 pm.", "output": "The guests were served dinner at 9 pm."}
+{"input": "I have receive your mail and I will reply you soon.", "output": "I have received your mail and I will reply to you soon."}
+{"input": "The new policy will effect to all the employees.", "output": "The new policy will affect all the employees."}
+{"input": "She was very much excited for the trip which plan for next week.", "output": "She was very excited about the trip which was planned for next week."}
+{"input": "The staff members was trained by a expert last week.", "output": "The staff members were trained by an expert last week."}
+{"input": "Dear Sir, I am writing to informed you that the project is delay due to shortage of staff. We are trying our best to complete it at the earliest. I will update you once it is done. Regards, Amit", "output": "Dear Sir, I am writing to inform you that the project is delayed due to a shortage of staff. We are trying our best to complete it at the earliest. I will update you once it is done. Regards, Amit"}
+{"input": "I am having a problem with my laptop since morning. It is not working properly and I have already restart it two times. Can you please check it today itself?", "output": "I have had a problem with my laptop since morning. It is not working properly and I have already restarted it twice. Can you please check it today itself?"}
+{"input": "The sales of our product has increased by 20 percent in the last quarter. The marketing team have done a excellent job. We are expecting more growth in the coming months.", "output": "The sales of our product have increased by 20 percent in the last quarter. The marketing team has done an excellent job. We are expecting more growth in the coming months."}
+{"input": "I am not feeling well since yesterday. I want to take a leave for two days. Kindly approve my leave and do the needful.", "output": "I have not been feeling well since yesterday. I want to take leave for two days. Kindly approve my leave and do the needful."}
+{"input": "We was planning to visit Goa next month but my brother is not agree. He is saying that it will be too much expensive. Let us discuss about it in the evening.", "output": "We were planning to visit Goa next month but my brother does not agree. He is saying that it will be too expensive. Let us discuss it in the evening."}
+{"input": "The client has approved the design which we send last week. Now we need to start the development work. The team is ready and we will begin from Monday.", "output": "The client has approved the design that we sent last week. Now we need to start the development work. The team is ready and we will begin on Monday."}
+{"input": "I have ordered a mobile from your website last week. The delivery was expected on Monday but it did not arrived yet. When I called the customer care, they was not able to give a proper answer.", "output": "I ordered a mobile from your website last week. The delivery was expected on Monday but it has not arrived yet. When I called customer care, they were not able to give a proper answer."}
+{"input": "My son is studying in 10th standard. He is weak in mathematics and he don't like the subject. We want to arrange a tuition teacher for him. Please suggest some good teacher nearby.", "output": "My son is studying in the 10th standard. He is weak in mathematics and he does not like the subject. We want to arrange a tuition teacher for him. Please suggest a good teacher nearby."}
+{"input": "All the employees are informed that the office will remain closed on 15th August. The staffs should complete there pending work before the holiday. Kindly note the same.", "output": "All employees are informed that the office will remain closed on 15th August. The staff should complete their pending work before the holiday. Kindly note the same."}
+{"input": "We have receive your request for address change. The updation will be done within two working days. Kindly revert if you need any clarification.", "output": "We have received your request for an address change. The updation will be done within two working days. Kindly revert if you need any clarification."}
+{"input": "We reached the station at 6 am and the train was already there. We was very tired because we did not slept properly. We had a cup of tea and then board the train.", "output": "We reached the station at 6 am and the train was already there. We were very tired because we had not slept properly. We had a cup of tea and then boarded the train."}
+{"input": "Ravi is working in our team since 2019. He is very hard working and he always complete his tasks on time. However, he need to improve his communication skills.", "output": "Ravi has been working in our team since 2019. He is very hardworking and he always completes his tasks on time. However, he needs to improve his communication skills."}
+{"input": "Thank you for your mail. We are sorry for the inconvenience which caused to you. We have forward your complaint to the concerned department and they will looked into the matter. We will revert you at the earliest.", "output": "Thank you for your mail. We are sorry for the inconvenience caused to you. We have forwarded your complaint to the concerned department and they will look into the matter. We will revert you at the earliest."}
+{"input": "My daughter have her annual day function tomorrow. She is very excited and she practice daily for the dance. We are planning to reach the school by 4 pm.", "output": "My daughter has her annual day function tomorrow. She is very excited and she practises daily for the dance. We are planning to reach the school by 4 pm."}
+{"input": "This report describe the findings of our survey which conducted in three villages. A total of 200 household was interviewed. The data was collected by trained volunteers.", "output": "This report describes the findings of our survey, which was conducted in three villages. A total of 200 households were interviewed. The data were collected by trained volunteers."}
+{"input": "I am waiting for your reply since last week. Kindly check the proposal and share your feedback. We need to finalise the vendor before Friday.", "output": "I have been waiting for your reply since last week. Kindly check the proposal and share your feedback. We need to finalise the vendor before Friday."}
+{"input": "Yesterday I go to the shop to buy a charger. The shopkeeper tell me that the original charger is not available. He gave me a duplicate one but it is not working.", "output": "Yesterday I went to the shop to buy a charger. The shopkeeper told me that the original charger was not available. He gave me a duplicate one but it is not working."}
+{"input": "Congratulations on your selection! Please find the attach offer letter. Kindly sign and return the copy within three days. If you have any doubt, feel free to contact me.", "output": "Congratulations on your selection! Please find the attached offer letter. Kindly sign and return the copy within three days. If you have any doubts, feel free to contact me."}
+{"input": "It was raining heavily since morning. The roads was flooded and the traffic was very bad. I reached office late by one hour.", "output": "It had been raining heavily since morning. The roads were flooded and the traffic was very bad. I reached the office an hour late."}
+{"input": "The new software is very user friendly but it crash sometimes. My team members has reported the same issue. Please fix it in the next updation.", "output": "The new software is very user friendly but it crashes sometimes. My team members have reported the same issue. Please fix it in the next updation."}
+{"input": "Our neighbour is staying in this colony since 1995. He is knowing everyone in the area. He always helps to the people in need.", "output": "Our neighbour has been staying in this colony since 1995. He knows everyone in the area. He always helps people in need."}
+{"input": "I have appeared for the exam last Monday. The paper was very tough and I am not sure about my answers. The results will be declare next month.", "output": "I appeared for the exam last Monday. The paper was very tough and I am not sure about my answers. The results will be declared next month."}
+{"input": "Dear customer, your account has been debit for Rs 500 on 12th March. If you have not done this transaction, please contact to our branch immediately. We request you to check your statement.", "output": "Dear customer, your account has been debited by Rs 500 on 12th March. If you have not done this transaction, please contact our branch immediately. We request you to check your statement."}
+{"input": "Please share the updated sheet. I am not able to found the correct file in the folder. Also confirm how many entries we have complete.", "output": "Please share the updated sheet. I am not able to find the correct file in the folder. Also confirm how many entries we have completed."}
+{"input": "We have booked a flat in your project last year. The possession was promised in December but the work is still not complete. We are paying rent and EMI both. Kindly look into this matter.", "output": "We booked a flat in your project last year. The possession was promised in December but the work is still not complete. We are paying both rent and EMI. Kindly look into this matter."}
+{"input": "She is preparing for the civil service exam since two years. She study for ten hours daily. Her parents is very supportive.", "output": "She has been preparing for the civil service exam for two years. She studies for ten hours daily. Her parents are very supportive."}
+{"input": "Please noted that the server will be down from 10 pm to 12 am tonight. Kindly saved your work before that. We are sorry for the inconvenience.", "output": "Please note that the server will be down from 10 pm to 12 am tonight. Kindly save your work before that. We are sorry for the inconvenience."}
+{"input": "We went to Ooty for the weekend. The weather was pleasant and we enjoy a lot. We visited the botanical garden and the lake. We are planning to go again next year.", "output": "We went to Ooty for the weekend. The weather was pleasant and we enjoyed it a lot. We visited the botanical garden and the lake. We are planning to go again next year."}
+{"input": "The vendor has not delivered the material on time. Because of this, our production is delay. We have already informed them many times but they don't respond properly.", "output": "The vendor has not delivered the material on time. Because of this, our production is delayed. We have already informed them many times but they do not respond properly."}
+{"input": "My grandfather is suffering from diabetes since ten years. He is taking medicines regularly. He also go for a walk every morning.", "output": "My grandfather has been suffering from diabetes for ten years. He is taking medicines regularly. He also goes for a walk every morning."}
+{"input": "I am sorry for the late reply. I was out of station for a week. I have go through your mail and I will sent the details by tomorrow. Thank you for your patience.", "output": "I am sorry for the late reply. I was out of station for a week. I have gone through your mail and I will send the details by tomorrow. Thank you for your patience."}
+{"input": "The children was playing outside when it start raining. They immediately run inside the house. Their mother make hot tea for them.", "output": "The children were playing outside when it started raining. They immediately ran inside the house. Their mother made hot tea for them."}
+{"input": "The meeting was started at 10 am. The manager discussed about the new targets for the quarter. All the members was asked to share their plan by Friday.", "output": "The meeting started at 10 am. The manager discussed the new targets for the quarter. All the members were asked to share their plan by Friday."}
+{"input": "I am having a severe headache since last night. I took a tablet but it did not gave any relief. I think I need to visit the doctor.", "output": "I have had a severe headache since last night. I took a tablet but it did not give any relief. I think I need to visit the doctor."}
+{"input": "We need to purchased new furniture for the reception area. The old chairs is broken. Please check the budget and place the order.", "output": "We need to purchase new furniture for the reception area. The old chairs are broken. Please check the budget and place the order."}
+{"input": "Did you saw the new shop which opened yesterday? They are selling fresh vegetables in a very reasonable rate. We should go there tomorrow morning.", "output": "Did you see the new shop that opened yesterday? They are selling fresh vegetables at a very reasonable rate. We should go there tomorrow morning."}
+{"input": "Your performance for the year 2023 have been excellent. You have achieve all your targets. The management has decided to give you a good increment.", "output": "Your performance for the year 2023 has been excellent. You have achieved all your targets. The management has decided to give you a good increment."}
+{"input": "The traffic was very heavy today morning. It take me two hours to reach to the office. I was late for a client meeting.", "output": "The traffic was very heavy today morning. It took me two hours to reach the office. I was late for a client meeting."}
+{"input": "Thank you for your support during the event. Your team was very co-operative. We are looking forward to work with you again.", "output": "Thank you for your support during the event. Your team was very cooperative. We are looking forward to working with you again."}
+{"input": "There is no water supply in our area since two days. We have complained to the municipality but nobody have taken any action. Kindly resolve the issue at the earliest.", "output": "There has been no water supply in our area for two days. We have complained to the municipality but nobody has taken any action. Kindly resolve the issue at the earliest."}
+{"input": "Parents are request to attend the parent teacher meeting on Saturday. The meeting will start at 9 am. Kindly bring the report cards of your child.", "output": "Parents are requested to attend the parent-teacher meeting on Saturday. The meeting will start at 9 am. Kindly bring the report card of your child."}
+{"input": "After the update, the app is not opening in my phone. I have restart the phone also. Please provide a solution as soon as possible.", "output": "After the update, the app is not opening on my phone. I have restarted the phone as well. Please provide a solution as soon as possible."}
+{"input": "The salary for the month of April has not been credited in my account. I have checked with the bank and they say no payment were received. Please look into it.", "output": "The salary for the month of April has not been credited to my account. I have checked with the bank and they say no payment was received. Please look into it."}
+{"input": "Last weekend we go to my native place. We met our relatives and had a good time. My mother prepare my favourite dishes. We returned on Sunday night.", "output": "Last weekend we went to my native place. We met our relatives and had a good time. My mother prepared my favourite dishes. We returned on Sunday night."}
+{"input": "The survey shows that most of the farmers is not aware about the new scheme. Many of them has not applied for the subsidy. The government need to create more awareness.", "output": "The survey shows that most of the farmers are not aware of the new scheme. Many of them have not applied for the subsidy. The government needs to create more awareness."}
+{"input": "We are happy to invite you for the wedding of my sister. The function will be hold on 20th May at our residence. Kindly grace the occasion with your family.", "output": "We are happy to invite you to the wedding of my sister. The function will be held on 20th May at our residence. Kindly grace the occasion with your family."}
+{"input": "The internet is very slow since yesterday. I am not able to attend the video calls properly. I have raise a complaint with the service provider.", "output": "The internet has been very slow since yesterday. I am not able to attend video calls properly. I have raised a complaint with the service provider."}
+{"input": "He is a honest and hardworking employee. He always complete his work before the deadline. However, he need to be more confident while speaking to the clients.", "output": "He is an honest and hardworking employee. He always completes his work before the deadline. However, he needs to be more confident while speaking to clients."}
+{"input": "Diwali is my favourite festival. We clean our house and decorate it with lights. My mother make sweets and we distributed them among our neighbours.", "output": "Diwali is my favourite festival. We clean our house and decorate it with lights. My mother makes sweets and we distribute them among our neighbours."}
+{"input": "I have raised this issue three times but it is not resolved yet. The concerned person is not responding to my mails. I am requesting you to escalate the matter.", "output": "I have raised this issue three times but it has not been resolved yet. The concerned person is not responding to my emails. I request you to escalate the matter."}
+{"input": "We will discuss about the budget in tomorrow's meeting.", "output": "We will discuss the budget in tomorrow's meeting."}
+{"input": "Let us discuss about the project timeline.", "output": "Let us discuss the project timeline."}
+{"input": "The team discussed about the new policy.", "output": "The team discussed the new policy."}
+{"input": "I want to discuss about my appraisal with you.", "output": "I want to discuss my appraisal with you."}
+{"input": "They were discussing about the venue for the event.", "output": "They were discussing the venue for the event."}
+{"input": "We should discuss about this matter before taking a decision.", "output": "We should discuss this matter before taking a decision."}
+{"input": "The manager discussed about the targets with the sales team.", "output": "The manager discussed the targets with the sales team."}
+{"input": "Can we discuss about the issue after lunch?", "output": "Can we discuss the issue after lunch?"}
+{"input": "The client meeting has been preponed to 3 pm.", "output": "The client meeting has been preponed to 3 pm."}
+{"input": "Kindly note that the review meeting is preponed by one hour.", "output": "Kindly note that the review meeting is preponed by one hour."}
+{"input": "The exam schedule was preponed due to the festival.", "output": "The exam schedule was preponed due to the festival."}
+{"input": "Our flight was preponed, so we had to leave early.", "output": "Our flight was preponed, so we had to leave early."}
+{"input": "The manager preponed the deadline without informing the team.", "output": "The manager preponed the deadline without informing the team."}
+{"input": "The event has been preponed to Saturday morning.", "output": "The event has been preponed to Saturday morning."}
+{"input": "Please check the revised agenda; the session is preponed to 10 am.", "output": "Please check the revised agenda; the session is preponed to 10 am."}
+{"input": "Kindly do the needful and confirm the booking.", "output": "Kindly do the needful and confirm the booking."}
+{"input": "I have shared the details with you; please do the needful.", "output": "I have shared the details with you; please do the needful."}
+{"input": "The documents are attached herewith; kindly do the needful.", "output": "The documents are attached herewith; kindly do the needful."}
+{"input": "Please do the needful at the earliest.", "output": "Please do the needful at the earliest."}
+{"input": "We have forwarded the request to the accounts team; they will do the needful.", "output": "We have forwarded the request to the accounts team; they will do the needful."}
+{"input": "Kindly do the needful and release the payment.", "output": "Kindly do the needful and release the payment."}
+{"input": "Do the needful and update the tracker before the call.", "output": "Do the needful and update the tracker before the call."}
+{"input": "Please revert with your confirmation by Friday.", "output": "Please revert with your confirmation by Friday."}
+{"input": "Kindly revert if you need any clarification.", "output": "Kindly revert if you need any clarification."}
+{"input": "I will revert to you after checking with the team.", "output": "I will revert to you after checking with the team."}
+{"input": "Please revert on this email at the earliest.", "output": "Please revert on this email at the earliest."}
+{"input": "Let me know if you need more details; I will revert shortly.", "output": "Let me know if you need more details; I will revert shortly."}
+{"input": "We request you to revert with the signed copy.", "output": "We request you to revert with the signed copy."}
+{"input": "I am yet to receive a revert from the vendor.", "output": "I am yet to receive a revert from the vendor."}
+{"input": "The updation of the customer records is in progress.", "output": "The updation of the customer records is in progress."}
+{"input": "Kindly check the updation status in the portal.", "output": "Kindly check the updation status in the portal."}
+{"input": "The updation will take two working days.", "output": "The updation will take two working days."}
+{"input": "We have completed the updation of the price list.", "output": "We have completed the updation of the price list."}
+{"input": "Please confirm the updation of your address.", "output": "Please confirm the updation of your address."}
+{"input": "The software updation is scheduled for tonight.", "output": "The software updation is scheduled for tonight."}
+{"input": "After the updation, the dashboard will show the new figures.", "output": "After the updation, the dashboard will show the new figures."}
+{"input": "I am out of station this week, so please contact my colleague.", "output": "I am out of station this week, so please contact my colleague."}
+{"input": "The manager is out of station and will be back on Monday.", "output": "The manager is out of station and will be back on Monday."}
+{"input": "Sorry for the delay; I was out of station for two days.", "output": "Sorry for the delay; I was out of station for two days."}
+{"input": "He is out of station, hence the approval is pending.", "output": "He is out of station, hence the approval is pending."}
+{"input": "Kindly note that the director is out of station until Friday.", "output": "Kindly note that the director is out of station until Friday."}
+{"input": "I will be out of station next week for a family function.", "output": "I will be out of station next week for a family function."}
+{"input": "Since she is out of station, the meeting has been postponed.", "output": "Since she is out of station, the meeting has been postponed."}
+{"input": "Kindly find the attached invoice for your reference.", "output": "Kindly find the attached invoice for your reference."}
+{"input": "Kindly confirm your availability for the meeting.", "output": "Kindly confirm your availability for the meeting."}
+{"input": "Kindly share the report before the end of the day.", "output": "Kindly share the report before the end of the day."}
+{"input": "Kindly note that the office will remain closed tomorrow.", "output": "Kindly note that the office will remain closed tomorrow."}
+{"input": "Kindly advise the team to follow the new process.", "output": "Kindly advise the team to follow the new process."}
+{"input": "Kindly acknowledge the receipt of this email.", "output": "Kindly acknowledge the receipt of this email."}
+{"input": "Kindly inform the security about the visitor.", "output": "Kindly inform the security about the visitor."}
+{"input": "Kindly check and approve the expense claim.", "output": "Kindly check and approve the expense claim."}
+{"input": "Please share the documents at the earliest.", "output": "Please share the documents at the earliest."}
+{"input": "We need the approval at the earliest.", "output": "We need the approval at the earliest."}
+{"input": "Kindly revert at the earliest.", "output": "Kindly revert at the earliest."}
+{"input": "The issue must be resolved at the earliest.", "output": "The issue must be resolved at the earliest."}
+{"input": "Please confirm the dates at the earliest.", "output": "Please confirm the dates at the earliest."}
+{"input": "I request you to process the refund at the earliest.", "output": "I request you to process the refund at the earliest."}
+{"input": "Send the revised draft at the earliest.", "output": "Send the revised draft at the earliest."}
+{"input": "He passed out from IIT Madras in 2018.", "output": "He passed out from IIT Madras in 2018."}
+{"input": "She passed out from a government school in Pune.", "output": "She passed out from a government school in Pune."}
+{"input": "My brother passed out from college last year.", "output": "My brother passed out from college last year."}
+{"input": "The candidates who passed out this year are eligible to apply.", "output": "The candidates who passed out this year are eligible to apply."}
+{"input": "I passed out from Delhi University with a degree in commerce.", "output": "I passed out from Delhi University with a degree in commerce."}
+{"input": "He is a passed out student of our institute.", "output": "He is a passed out student of our institute."}
+{"input": "Many students who passed out from this college got good jobs.", "output": "Many students who passed out from this college got good jobs."}
+{"input": "After she passed out, she joined a company in Bangalore.", "output": "After she passed out, she joined a company in Bangalore."}
+{"input": "My cousin brother is coming to visit us next week.", "output": "My cousin brother is coming to visit us next week."}
+{"input": "I will be staying with my cousin brother in Chennai.", "output": "I will be staying with my cousin brother in Chennai."}
+{"input": "Her cousin brother works in a bank.", "output": "Her cousin brother works in a bank."}
+{"input": "My cousin brother got married last month.", "output": "My cousin brother got married last month."}
+{"input": "We are planning a trip with my cousin brother and his family.", "output": "We are planning a trip with my cousin brother and his family."}
+{"input": "My cousin brother helped me during the admission process.", "output": "My cousin brother helped me during the admission process."}
+{"input": "His cousin brother is studying engineering.", "output": "His cousin brother is studying engineering."}
+{"input": "She is finding it difficult to cope up with the workload.", "output": "She is finding it difficult to cope up with the workload."}
+{"input": "I am trying to cope up with the new schedule.", "output": "I am trying to cope up with the new schedule."}
+{"input": "He could not cope up with the pressure of the job.", "output": "He could not cope up with the pressure of the job."}
+{"input": "It took me a week to cope up with the changes.", "output": "It took me a week to cope up with the changes."}
+{"input": "The team is working hard to cope up with the demand.", "output": "The team is working hard to cope up with the demand."}
+{"input": "Some students are not able to cope up with the syllabus.", "output": "Some students are not able to cope up with the syllabus."}
+{"input": "We need to cope up with the latest technology.", "output": "We need to cope up with the latest technology."}
+{"input": "I met him a few years back at a conference.", "output": "I met him a few years back at a conference."}
+{"input": "We shifted to this house ten years back.", "output": "We shifted to this house ten years back."}
+{"input": "She started her career as a teacher years back.", "output": "She started her career as a teacher years back."}
+{"input": "A few years back, this area was full of trees.", "output": "A few years back, this area was full of trees."}
+{"input": "He left the company two years back.", "output": "He left the company two years back."}
+{"input": "I visited Kerala years back and loved it.", "output": "I visited Kerala years back and loved it."}
+{"input": "Our company was started twenty years back.", "output": "Our company was started twenty years back."}
+{"input": "I met your father today morning at the market.", "output": "I met your father today morning at the market."}
+{"input": "The meeting was scheduled for today morning.", "output": "The meeting was scheduled for today morning."}
+{"input": "I received your call today morning but could not answer.", "output": "I received your call today morning but could not answer."}
+{"input": "It was raining heavily today morning.", "output": "It was raining heavily today morning."}
+{"input": "Today morning I finished the pending report.", "output": "Today morning I finished the pending report."}
+{"input": "She told me today morning that she is unwell.", "output": "She told me today morning that she is unwell."}
+{"input": "We had a long discussion today morning.", "output": "We had a long discussion today morning."}
+{"input": "He has a good name in the market.", "output": "He has a good name in the market."}
+{"input": "Our company has earned a good name over the years.", "output": "Our company has earned a good name over the years."}
+{"input": "She has built a good name as a reliable consultant.", "output": "She has built a good name as a reliable consultant."}
+{"input": "The school has a good name in the city.", "output": "The school has a good name in the city."}
+{"input": "It is important to maintain a good name in business.", "output": "It is important to maintain a good name in business."}
+{"input": "His father has a good name in the village.", "output": "His father has a good name in the village."}
+{"input": "I will revert to you by evening.", "output": "I will revert to you by evening."}
+{"input": "Please revert once you receive the documents.", "output": "Please revert once you receive the documents."}
+{"input": "He will revert after the client call.", "output": "He will revert after the client call."}
+{"input": "Kindly revert with your approval by Monday.", "output": "Kindly revert with your approval by Monday."}
+{"input": "We will revert to you with the revised quote.", "output": "We will revert to you with the revised quote."}
+{"input": "Please revert at your earliest convenience.", "output": "Please revert at your earliest convenience."}
+{"input": "I will revert once the manager approves the request.", "output": "I will revert once the manager approves the request."}
+{"input": "She will revert to you after checking the accounts.", "output": "She will revert to you after checking the accounts."}
+{"input": "Kindly revert on the proposal before Friday.", "output": "Kindly revert on the proposal before Friday."}
+{"input": "The vendor will revert with the delivery timeline.", "output": "The vendor will revert with the delivery timeline."}
+{"input": "Please revert to this email with your comments.", "output": "Please revert to this email with your comments."}
+{"input": "I will revert to you by tomorrow morning.", "output": "I will revert to you by tomorrow morning."}
+{"input": "We request you to revert by the end of the day.", "output": "We request you to revert by the end of the day."}
+{"input": "He has promised to revert by noon.", "output": "He has promised to revert by noon."}
+{"input": "Please revert with the corrected invoice.", "output": "Please revert with the corrected invoice."}
+{"input": "I will revert after the internal review.", "output": "I will revert after the internal review."}
+{"input": "Kindly revert to the HR team with your documents.", "output": "Kindly revert to the HR team with your documents."}
+{"input": "She has not reverted to my email yet.", "output": "She has not reverted to my email yet."}
+{"input": "We will revert to you shortly.", "output": "We will revert to you shortly."}
+{"input": "Please revert if the dates are not suitable.", "output": "Please revert if the dates are not suitable."}
+{"input": "I will revert with the final schedule by Friday.", "output": "I will revert with the final schedule by Friday."}
+{"input": "The team will revert after the site visit.", "output": "The team will revert after the site visit."}
+{"input": "Kindly revert on the pending approval.", "output": "Kindly revert on the pending approval."}
+{"input": "Please revert to us with your availability.", "output": "Please revert to us with your availability."}
+{"input": "I will revert to you once the payment is confirmed.", "output": "I will revert to you once the payment is confirmed."}
+{"input": "He will revert with the details by evening.", "output": "He will revert with the details by evening."}
+{"input": "Please revert at the earliest so we can proceed.", "output": "Please revert at the earliest so we can proceed."}
+{"input": "We will revert to you after the board meeting.", "output": "We will revert to you after the board meeting."}
+{"input": "Kindly revert with your signature on the agreement.", "output": "Kindly revert with your signature on the agreement."}
+{"input": "I will revert to you by the end of this week.", "output": "I will revert to you by the end of this week."}
+{"input": "She will revert once she is back from leave.", "output": "She will revert once she is back from leave."}
+{"input": "Please revert on this matter at the earliest.", "output": "Please revert on this matter at the earliest."}
+{"input": "The accounts team will revert with the clarification.", "output": "The accounts team will revert with the clarification."}
+{"input": "I will revert to you after speaking to the client.", "output": "I will revert to you after speaking to the client."}
+{"input": "Kindly revert if any changes are required.", "output": "Kindly revert if any changes are required."}
+{"input": "We will revert with the updated status tomorrow.", "output": "We will revert with the updated status tomorrow."}
+{"input": "Please revert to the sender with the required details.", "output": "Please revert to the sender with the required details."}
+{"input": "He will revert to you by Monday evening.", "output": "He will revert to you by Monday evening."}
+{"input": "I will revert once I hear from the supplier.", "output": "I will revert once I hear from the supplier."}
+{"input": "Kindly revert with your confirmation at the earliest.", "output": "Kindly revert with your confirmation at the earliest."}
+{"input": "We are waiting for you to revert on the quotation.", "output": "We are waiting for you to revert on the quotation."}
+{"input": "Please revert to me if you need more time.", "output": "Please revert to me if you need more time."}
+{"input": "I will revert with a detailed reply by tomorrow.", "output": "I will revert with a detailed reply by tomorrow."}
+{"input": "The HR team will revert to you regarding the interview.", "output": "The HR team will revert to you regarding the interview."}
+{"input": "Kindly revert on the revised draft.", "output": "Kindly revert on the revised draft."}
+{"input": "Please revert with your decision by Thursday.", "output": "Please revert with your decision by Thursday."}
+{"input": "I will revert to you after the discussion.", "output": "I will revert to you after the discussion."}
+{"input": "She will revert with the approved copy soon.", "output": "She will revert with the approved copy soon."}
+{"input": "We will revert to you by Friday evening.", "output": "We will revert to you by Friday evening."}
+{"input": "Please revert to this mail with your confirmation.", "output": "Please revert to this mail with your confirmation."}
+{"input": "The meeting was preponed to 9 AM.", "output": "The meeting was preponed to 9 AM."}
+{"input": "Our call has been preponed to Monday.", "output": "Our call has been preponed to Monday."}
+{"input": "The event was preponed to next week.", "output": "The event was preponed to next week."}
+{"input": "The interview was preponed to 11 am.", "output": "The interview was preponed to 11 am."}
+{"input": "The review meeting has been preponed to Friday.", "output": "The review meeting has been preponed to Friday."}
+{"input": "The training session was preponed to 2 pm.", "output": "The training session was preponed to 2 pm."}
+{"input": "The deadline was preponed to 15th March.", "output": "The deadline was preponed to 15th March."}
+{"input": "The client visit was preponed to tomorrow.", "output": "The client visit was preponed to tomorrow."}
+{"input": "The board meeting has been preponed to 8 am.", "output": "The board meeting has been preponed to 8 am."}
+{"input": "The webinar was preponed to Saturday afternoon.", "output": "The webinar was preponed to Saturday afternoon."}
+{"input": "Our weekly sync has been preponed to 4 pm.", "output": "Our weekly sync has been preponed to 4 pm."}
+{"input": "The exam was preponed to 20th April.", "output": "The exam was preponed to 20th April."}
+{"input": "The product launch was preponed to June.", "output": "The product launch was preponed to June."}
+{"input": "The team meeting was preponed to 10.30 am.", "output": "The team meeting was preponed to 10.30 am."}
+{"input": "The site inspection was preponed to Monday morning.", "output": "The site inspection was preponed to Monday morning."}
+{"input": "The conference has been preponed to December.", "output": "The conference has been preponed to December."}
+{"input": "The audit was preponed to next Tuesday.", "output": "The audit was preponed to next Tuesday."}
+{"input": "The parent meeting was preponed to 5 pm.", "output": "The parent meeting was preponed to 5 pm."}
+{"input": "The demo has been preponed to 3.30 pm.", "output": "The demo has been preponed to 3.30 pm."}
+{"input": "The appraisal discussion was preponed to this Friday.", "output": "The appraisal discussion was preponed to this Friday."}
+{"input": "The flight was preponed to 6 am.", "output": "The flight was preponed to 6 am."}
+{"input": "The ceremony was preponed to Sunday evening.", "output": "The ceremony was preponed to Sunday evening."}
+{"input": "The workshop has been preponed to 9.30 am.", "output": "The workshop has been preponed to 9.30 am."}
+{"input": "The quarterly review was preponed to 7th July.", "output": "The quarterly review was preponed to 7th July."}
+{"input": "The vaccination camp was preponed to tomorrow morning.", "output": "The vaccination camp was preponed to tomorrow morning."}
+{"input": "The seminar was preponed to 12 noon.", "output": "The seminar was preponed to 12 noon."}
+{"input": "The project kickoff has been preponed to Monday.", "output": "The project kickoff has been preponed to Monday."}
+{"input": "The health checkup was preponed to 8.30 am.", "output": "The health checkup was preponed to 8.30 am."}
+{"input": "The annual day was preponed to 25th February.", "output": "The annual day was preponed to 25th February."}
+{"input": "The client call was preponed to 5.30 pm.", "output": "The client call was preponed to 5.30 pm."}
+{"input": "The budget meeting has been preponed to Wednesday.", "output": "The budget meeting has been preponed to Wednesday."}
+{"input": "The sports day was preponed to 10th November.", "output": "The sports day was preponed to 10th November."}
+{"input": "The induction programme was preponed to 1st August.", "output": "The induction programme was preponed to 1st August."}
+{"input": "The press meet has been preponed to 6 pm.", "output": "The press meet has been preponed to 6 pm."}
+{"input": "The faculty meeting was preponed to 3 pm.", "output": "The faculty meeting was preponed to 3 pm."}
+{"input": "The vendor meeting was preponed to 11.30 am.", "output": "The vendor meeting was preponed to 11.30 am."}
+{"input": "The cultural programme was preponed to Saturday.", "output": "The cultural programme was preponed to Saturday."}
+{"input": "The monthly report review was preponed to 4.30 pm.", "output": "The monthly report review was preponed to 4.30 pm."}
+{"input": "The safety drill has been preponed to 9 am.", "output": "The safety drill has been preponed to 9 am."}
+{"input": "The alumni meet was preponed to 18th December.", "output": "The alumni meet was preponed to 18th December."}
+{"input": "The customer demo was preponed to 2.30 pm.", "output": "The customer demo was preponed to 2.30 pm."}
+{"input": "The planning session has been preponed to Thursday.", "output": "The planning session has been preponed to Thursday."}
+{"input": "The yoga session was preponed to 6.30 am.", "output": "The yoga session was preponed to 6.30 am."}
+{"input": "The mock test was preponed to 22nd September.", "output": "The mock test was preponed to 22nd September."}
+{"input": "The team outing was preponed to next Friday.", "output": "The team outing was preponed to next Friday."}
+{"input": "The investor call has been preponed to 7 pm.", "output": "The investor call has been preponed to 7 pm."}
+{"input": "The dental appointment was preponed to 10 am.", "output": "The dental appointment was preponed to 10 am."}
+{"input": "The parent-teacher meeting was preponed to 1 pm.", "output": "The parent-teacher meeting was preponed to 1 pm."}
+{"input": "The graduation ceremony was preponed to 30th May.", "output": "The graduation ceremony was preponed to 30th May."}
+{"input": "The final presentation was preponed to 4 pm.", "output": "The final presentation was preponed to 4 pm."}

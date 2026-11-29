@@ -1,0 +1,129 @@
+# Gram prompt frameworks — CRAFT and CO-STAR, combinable.
+#
+# Owner: AGENT 3 — LLM. Data-driven: adding a framework never requires code
+# changes in the refine pipeline. The selection rule table below is applied
+# by code, never by the model (PLAN.md Section 7).
+
+task_type_rules:
+  coding:           craft
+  writing:          co-star
+  analysis:         craft
+  research:         co-star
+  data_extraction:  craft
+  image_generation: image_prompt
+  brainstorming:    craft
+  explanation:      co-star
+  agentic_task:     coding_spec
+  trivial:          plain_direct
+  other:            craft
+
+frameworks:
+  craft:
+    name: CRAFT
+    description: "Structured content generation, writing tasks with clear deliverables"
+    required_slots: [context, role, action, format]
+    optional_slots: [tone]
+    template: |
+      Context: {context}
+
+      Role: {role}
+
+      Action: {action}
+
+      Format: {format}
+      {tone_block}
+
+  co-star:
+    name: CO-STAR
+    description: "Professional writing, communication tasks, audience-aware content"
+    required_slots: [context, objective, audience, response]
+    optional_slots: [style, tone]
+    template: |
+      Context: {context}
+
+      Objective: {objective}
+
+      Audience: {audience}
+
+      Response: {response}
+      {style_block}
+      {tone_block}
+
+  hybrid:
+    name: Hybrid CRAFT + CO-STAR
+    description: "Both a structured deliverable AND specific audience/style targeting"
+    required_slots: [context, role, action, format, objective, audience, response]
+    optional_slots: [tone, style]
+    merge_rule: "shared slots (Context, Tone) appear once, never duplicated"
+    template: |
+      Context: {context}
+
+      Role: {role}
+
+      Action: {action}
+
+      Format: {format}
+
+      Objective: {objective}
+
+      Audience: {audience}
+
+      Response: {response}
+      {tone_block}
+      {style_block}
+
+  image_prompt:
+    name: Image Prompt
+    description: "Subject, style, lighting, camera, parameters"
+    required_slots: [subject, style, lighting, camera, parameters]
+    optional_slots: []
+    template: |
+      Subject: {subject}
+
+      Style: {style}
+
+      Lighting: {lighting}
+
+      Camera: {camera}
+
+      Parameters: {parameters}
+
+  coding_spec:
+    name: Coding Agent Spec
+    description: "Goal, constraints, files, acceptance criteria"
+    required_slots: [goal, constraints, files, acceptance_criteria]
+    optional_slots: []
+    template: |
+      Goal: {goal}
+
+      Constraints: {constraints}
+
+      Files: {files}
+
+      Acceptance Criteria: {acceptance_criteria}
+
+  plain_direct:
+    name: Plain Direct
+    description: "Trivial one-line requests, no scaffolding needed"
+    required_slots: [request]
+    optional_slots: []
+    template: |
+      {request}
+
+  fallback:
+    name: Fallback
+    description: "Step-by-step reasoning for complex analysis tasks"
+    required_slots: [task, reasoning_steps, expected_output]
+    optional_slots: []
+    template: |
+      Task: {task}
+
+      Reasoning Steps:
+      {reasoning_steps}
+
+      Expected Output: {expected_output}
+
+placeholders:
+  required: "[PLACEHOLDER]"
+  tone: "Tone: {tone}"
+  style: "Style: {style}"

@@ -1,0 +1,39 @@
+# Fine-tuned model weights (too large for GitHub)
+*.gguf
+
+# Ollama config (machine-specific)
+Modelfile
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# PyInstaller build output
+dist/
+build/
+*.spec
+
+# App data and logs
+*.db
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset source files (large, regeneratable)
+src_data/
+
+# Node modules (from dataset generator)
+node_modules/

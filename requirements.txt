@@ -1,0 +1,23 @@
+# Gram — Dependencies
+# Python 3.10+ / 3.14 (Windows 10/11 64-bit)
+
+# Core GUI & Win32 Integration
+PyQt6>=6.5.0
+pywin32>=306
+psutil>=5.9.0
+
+# Data Validation & Frameworks
+pydantic>=2.0.0
+pyyaml>=6.0
+
+# LLM & HTTP Client
+ollama>=0.4.0
+httpx>=0.25.0
+
+# Asset Generation & Packaging
+Pillow>=10.0.0
+pyinstaller>=6.0.0
+
+# Testing & Quality Assurance
+pytest>=7.4.0
+pytest-qt>=4.2.0
