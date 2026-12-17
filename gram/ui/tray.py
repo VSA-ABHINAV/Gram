@@ -11,6 +11,8 @@ from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QAction, QColor, QFont, QIcon, QPainter, QPixmap
 from PyQt6.QtWidgets import QMenu, QMessageBox, QSystemTrayIcon, QWidget
 
+from gram import __version__
+
 
 def create_tray_icon(state: str = "active") -> QIcon:
     """Dynamically generate a crisp tray icon with multiple DPI sizes.
@@ -141,7 +143,7 @@ class GramTrayIcon(QSystemTrayIcon):
         QMessageBox.information(
             None,
             "About Gram",
-            "Gram v0.2.0\n\n"
+            f"Gram v{__version__}\n\n"
             "Desktop grammar correction and prompt refinement for Windows.\n"
             "Privacy-first: local LLM inference only (Ollama).\n\n"
             "Hotkeys:\n"
